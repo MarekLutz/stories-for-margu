@@ -302,7 +302,7 @@
         '<div class="title"></div>' +
         '<div class="sub"></div>';
       t.querySelector(".title").textContent = ep.title;
-      t.querySelector(".sub").textContent = soon ? "Coming soon" : (ep.subtitle || "");
+      t.querySelector(".sub").textContent = ep.subtitle || (soon ? "Coming soon" : "");
       if (!soon) t.onclick = () => openPlayer(ep);
       grid.appendChild(t);
     });
