@@ -1,0 +1,298 @@
+{
+ "lines": [
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Ahoj, Margu. Dnešný príbeh je o Thorovi, bohovi hromu, a o tej najdôležitejšej veci, ktorú mal: o jeho kladive. Volalo sa Mjölnir. Povieš to? Mjol-nír. Mjölnir!",
+   "start": 0.0,
+   "end": 14.43
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Mjölnir nebolo obyčajné kladivo. Keď ním Thor zatočil, po oblohe zahrmelo. Keď ho hodil, vždy, ale naozaj vždy sa mu vrátilo späť do ruky. S Mjölnirom Thor chránil bohov pred obrami, ktorí žili v studených zasnežených horách.",
+   "start": 16.36,
+   "end": 34.19
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Jedného rána sa Thor zobudil vo svojej veľkej drevenej posteli. Ponaťahoval sa. Zívol si tým najväčším zívnutím. A natiahol ruku po kladive, ktoré mal vždy hneď vedľa seba.",
+   "start": 35.96,
+   "end": 48.94
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Nebolo tam.",
+   "start": 51.71,
+   "end": 52.8
+  },
+  {
+   "who": "THOR",
+   "text": "Hm? Kde je moje kladivo?",
+   "start": 53.25,
+   "end": 55.22
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Pozrel sa pod vankúš.",
+   "start": 56.02,
+   "end": 57.61
+  },
+  {
+   "who": "THOR",
+   "text": "Tu nie je.",
+   "start": 58.39,
+   "end": 59.67
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Pozrel sa pod posteľ.",
+   "start": 60.12,
+   "end": 61.96
+  },
+  {
+   "who": "THOR",
+   "text": "Ani tu nie je!",
+   "start": 62.41,
+   "end": 64.09
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Pozrel sa do topánok, za dvere, a dokonca aj do sena pre kozy.",
+   "start": 64.54,
+   "end": 69.58
+  },
+  {
+   "who": "THOR",
+   "text": "KDE... JE... MOJE... KLADIVO?!",
+   "start": 70.03,
+   "end": 73.39
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Thorova ryšavá brada sa triasla. Aj tvár mu očervenela. A keď Thor potreboval pomoc s niečím zložitým, mohol sa obrátiť iba na jedného. Na najprefíkanejšieho zo všetkých bohov: na Lokiho.",
+   "start": 78.61,
+   "end": 93.41
+  },
+  {
+   "who": "LOKI",
+   "text": "Dobré ráno, Thor! Vyzeráš... trošku rozrušene.",
+   "start": 93.86,
+   "end": 98.5
+  },
+  {
+   "who": "THOR",
+   "text": "Loki! Moje kladivo zmizlo. Niekto mi ukradol Mjölnir!",
+   "start": 98.95,
+   "end": 103.25
+  },
+  {
+   "who": "LOKI",
+   "text": "Ukradol? Ojoj, to je zlé. To je veľmi, veľmi zlé. Keď sa obri dozvedia, že nemáš kladivo, budú tu cez hory dupotať, ani sa nenazdáš.",
+   "start": 104.04,
+   "end": 115.88
+  },
+  {
+   "who": "THOR",
+   "text": "To viem aj ja! Tak mi ho pomôž nájsť!",
+   "start": 116.33,
+   "end": 119.14
+  },
+  {
+   "who": "LOKI",
+   "text": "Hmm. Myslím, že ho vzal nejaký obor. A aby som obra našiel, musím letieť. Viem presne, koho poprosiť.",
+   "start": 119.9,
+   "end": 128.94
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Tak Loki s Thorom išli za bohyňou Freyou. Freya bola najkrajšia zo všetkých bohýň. Mala zlaté vlasy, jazdila na voze, ktorý ťahali dve veľké mačky, a mala čarovný plášť zo sokolích pierok. Kto si ho obliekol, vedel lietať ako vták.",
+   "start": 129.39,
+   "end": 147.71
+  },
+  {
+   "who": "LOKI",
+   "text": "Freya, zlatko. Mohli by sme si požičať tvoj pierkový plášť? Thor stratil kladivo.",
+   "start": 148.16,
+   "end": 154.8
+  },
+  {
+   "who": "FREYA",
+   "text": "Thor stratil kladivo? Tak si ho, samozrejme, požičaj. Požičala by som ti ho, aj keby bol celý zo zlata.",
+   "start": 155.25,
+   "end": 162.44
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Loki si obliekol plášť. Fuuuš! Z rúk sa mu stali krídla. A vzlietol hore, ponad dúhový most, ponad lesy a zamrznuté rieky, až do Jötunheimu, krajiny obrov.",
+   "start": 163.22,
+   "end": 177.14
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Tam na kopci sedel obor. Volal sa Thrym a bol to kráľ mrazivých obrov. Práve zapletal zlaté stužky svojim psom a česal hrivy svojim koňom, a pritom si spokojne pobrukoval, akoby sa z niečoho veľmi tešil.",
+   "start": 182.04,
+   "end": 197.64
+  },
+  {
+   "who": "THRYM",
+   "text": "No toto, no toto. Veď to je Loki. Čo ty tu robíš, tak ďaleko od domova?",
+   "start": 198.09,
+   "end": 205.53
+  },
+  {
+   "who": "LOKI",
+   "text": "Ale, nič zvláštne. Len tak poletujem. Pekné počasie. Zasnežené. A... nevidel si náhodou nejaké kladivo?",
+   "start": 205.98,
+   "end": 215.34
+  },
+  {
+   "who": "THRYM",
+   "text": "Kladivo? Možno hej. Možno som vzal Thorovo kladivo. Možno som ho skryl hlboko, hlbočizne pod zem, tak hlboko, že ho nikto nikdy nenájde.",
+   "start": 215.79,
+   "end": 227.71
+  },
+  {
+   "who": "LOKI",
+   "text": "Aha. A ako hlboko presne?",
+   "start": 228.16,
+   "end": 232.15
+  },
+  {
+   "who": "THRYM",
+   "text": "Osem míľ hlboko!",
+   "start": 232.93,
+   "end": 235.03
+  },
+  {
+   "who": "LOKI",
+   "text": "To je... dosť hlboko. A čo by si chcel za to, aby si ho vrátil?",
+   "start": 235.78,
+   "end": 241.62
+  },
+  {
+   "who": "THRYM",
+   "text": "Iba jednu vec. Chcem si vziať bohyňu Freyu. Priveď mi Freyu ako nevestu a Thor dostane svoje kladivo.",
+   "start": 242.07,
+   "end": 250.79
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Loki mával pierkovými krídlami, čo najrýchlejšie vedel, celú cestu domov. Thor ho už čakal pri dverách.",
+   "start": 251.24,
+   "end": 259.16
+  },
+  {
+   "who": "THOR",
+   "text": "No? Našiel si ho?",
+   "start": 259.61,
+   "end": 261.87
+  },
+  {
+   "who": "LOKI",
+   "text": "Našiel. Teda, našiel som toho, kto ho vzal. Thrym, kráľ obrov. Skryl ho osem míľ pod zemou.",
+   "start": 262.62,
+   "end": 271.58
+  },
+  {
+   "who": "THOR",
+   "text": "Osem míľ?!",
+   "start": 272.03,
+   "end": 273.39
+  },
+  {
+   "who": "LOKI",
+   "text": "A vráti ho iba vtedy... ak si ho Freya vezme.",
+   "start": 274.16,
+   "end": 278.24
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Tak sa vrátili k Freye.",
+   "start": 278.69,
+   "end": 280.61
+  },
+  {
+   "who": "THOR",
+   "text": "Freya! Obleč si najkrajšie šaty. Budeš sa vydávať za obra.",
+   "start": 281.06,
+   "end": 285.52
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Ojoj. Freya nebola nadšená. Ani trošičku. Tak sa nahnevala, že sa celá sieň otriasla. Lavice drnčali. A jej krásny zlatý náhrdelník urobil cink, cink, cink! a korálky sa rozskákali po celej zemi.",
+   "start": 287.11,
+   "end": 304.95
+  },
+  {
+   "who": "FREYA",
+   "text": "Vydať sa za OBRA? Ja? Bývať v tých studených, smradľavých horách s Thrymom a jeho psami? Ani náhodou! Nájdi si svoje kladivo sám, Thor!",
+   "start": 305.4,
+   "end": 315.4
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Thor a Loki vyšli z Freyinej siene. Thor si sadol na kameň a podoprel si bradu rukami.",
+   "start": 316.17,
+   "end": 322.57
+  },
+  {
+   "who": "THOR",
+   "text": "Žiadne kladivo. Žiadna Freya. Čo teraz?",
+   "start": 323.02,
+   "end": 326.43
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Loki sa pozrel na Thora. Pozrel sa na jeho veľké čižmy, na jeho veľké ruky a na jeho veľkú ryšavú bradu. A na Lokiho tvári sa rozlial prefíkaný úsmev.",
+   "start": 327.23,
+   "end": 339.79
+  },
+  {
+   "who": "LOKI",
+   "text": "Thor... mám nápad.",
+   "start": 340.24,
+   "end": 342.86
+  },
+  {
+   "who": "THOR",
+   "text": "Ten úsmev sa mi nepáči, Loki.",
+   "start": 343.65,
+   "end": 346.06
+  },
+  {
+   "who": "LOKI",
+   "text": "Thrym chce nevestu. Tak mu dáme nevestu. Nevestu v dlhých bielych šatách a so závojom cez tvár, aby nikto nevidel, kto to v skutočnosti je.",
+   "start": 346.82,
+   "end": 357.44
+  },
+  {
+   "who": "THOR",
+   "text": "Ale Freya povedala nie.",
+   "start": 358.23,
+   "end": 360.47
+  },
+  {
+   "who": "LOKI",
+   "text": "A kto hovorí o Freye? Myslel som... teba.",
+   "start": 360.92,
+   "end": 365.16
+  },
+  {
+   "who": "THOR",
+   "text": "MŇA?!",
+   "start": 365.61,
+   "end": 366.65
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Oblečie sa Thor naozaj za nevestu? Všimne si to obor? A dostane Thor ešte niekedy svoje kladivo späť? To sa dozvieš nabudúce, v druhej časti: Thorova svadba.",
+   "start": 371.55,
+   "end": 383.79
+  },
+  {
+   "who": "MAREK A ĽUBI",
+   "text": "Dobrú noc, Margu!",
+   "start": 384.24,
+   "end": 386.0
+  }
+ ]
+}

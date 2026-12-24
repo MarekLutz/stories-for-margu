@@ -13,13 +13,15 @@ window.EPISODES = [
     id: "intro",
     title:    { en: "Meet the Gods", sk: "Zoznám sa s bohmi" },
     subtitle: { en: "The great tree and who lives there", sk: "Veľký strom a kto na ňom býva" },
-    art: "art/tree.svg", color: "#1f6f50"
+    art: "art/tree.svg", color: "#1f6f50",
+    audio: { sk: "audio/intro.sk.mp3" }, transcript: { sk: "transcripts/intro.sk.json" }, added: "2026-12-24"
   },
   {
     id: "thor-1",
     title:    { en: "Thor's Stolen Hammer", sk: "Thorovo ukradnuté kladivo" },
     subtitle: { en: "Part 1: The hammer is gone!", sk: "1. časť: Kladivo zmizlo!" },
-    art: "art/thor.svg", color: "#a83a2c"
+    art: "art/thor.svg", color: "#a83a2c",
+    audio: { sk: "audio/thor-1.sk.mp3" }, transcript: { sk: "transcripts/thor-1.sk.json" }, added: "2026-12-24"
   },
   {
     id: "thor-2",
