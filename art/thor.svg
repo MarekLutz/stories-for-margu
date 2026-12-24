@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- hammer -->
+  <g transform="rotate(-18 150 120)">
+    <rect x="146" y="95" width="10" height="70" rx="4" fill="#8a5a33"/>
+    <rect x="126" y="70" width="50" height="34" rx="6" fill="#9aa7b4" stroke="#5d6b78" stroke-width="3"/>
+    <rect x="132" y="80" width="38" height="5" rx="2" fill="#c7d0d9"/>
+  </g>
+  <!-- body -->
+  <path d="M45 200 Q50 150 100 145 Q150 150 155 200 Z" fill="#c0392b"/>
+  <!-- face -->
+  <circle cx="100" cy="98" r="40" fill="#f4c9a0"/>
+  <!-- beard -->
+  <path d="M60 100 Q62 160 100 168 Q138 160 140 100 Q128 128 100 128 Q72 128 60 100 Z" fill="#e0662d"/>
+  <path d="M84 120 Q100 112 116 120 Q100 126 84 120 Z" fill="#c4501e"/>
+  <!-- eyes -->
+  <circle cx="86" cy="96" r="5" fill="#2b2b3a"/><circle cx="114" cy="96" r="5" fill="#2b2b3a"/>
+  <circle cx="88" cy="94" r="1.6" fill="#fff"/><circle cx="116" cy="94" r="1.6" fill="#fff"/>
+  <path d="M77 85 L94 88 M106 88 L123 85" stroke="#c4501e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="76" cy="108" r="6" fill="#f2a58a" opacity=".6"/><circle cx="124" cy="108" r="6" fill="#f2a58a" opacity=".6"/>
+  <!-- helmet -->
+  <path d="M58 82 Q60 40 100 38 Q140 40 142 82 Z" fill="#9aa7b4" stroke="#5d6b78" stroke-width="3"/>
+  <rect x="56" y="76" width="88" height="10" rx="5" fill="#f1c40f"/>
+  <!-- wings -->
+  <path d="M58 66 Q30 50 22 26 Q40 40 46 36 Q42 50 60 56 Z" fill="#fff" stroke="#c7d0d9" stroke-width="2"/>
+  <path d="M142 66 Q170 50 178 26 Q160 40 154 36 Q158 50 140 56 Z" fill="#fff" stroke="#c7d0d9" stroke-width="2"/>
+  <!-- lightning -->
+  <path d="M30 120 L42 120 L34 136 L46 136 L26 160 L32 142 L22 142 Z" fill="#f1c40f"/>
+</svg>

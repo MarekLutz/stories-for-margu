@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="80" r="62" fill="#27ae60"/>
+  <circle cx="60" cy="95" r="38" fill="#2ecc71"/><circle cx="142" cy="95" r="38" fill="#2ecc71"/>
+  <circle cx="100" cy="48" r="40" fill="#58d68d"/>
+  <path d="M88 200 L92 120 Q80 100 64 96 Q86 98 96 112 L100 80 L104 112 Q114 98 136 96 Q120 100 108 120 L112 200 Z" fill="#8a5a33"/>
+  <path d="M60 200 Q80 186 90 172 M140 200 Q120 186 110 172" stroke="#8a5a33" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <g fill="#fff59d"><circle cx="70" cy="70" r="4"/><circle cx="130" cy="60" r="4"/><circle cx="104" cy="30" r="4"/><circle cx="150" cy="104" r="4"/><circle cx="52" cy="108" r="4"/></g>
+  <!-- squirrel Ratatoskr -->
+  <g transform="translate(112 128)">
+    <path d="M14 20 Q34 10 26 -8 Q20 6 10 8 Z" fill="#e67e22"/>
+    <ellipse cx="8" cy="16" rx="8" ry="10" fill="#e67e22"/>
+    <circle cx="6" cy="4" r="6" fill="#e67e22"/><circle cx="4" cy="3" r="1.5" fill="#1c1c28"/>
+  </g>
+</svg>
