@@ -16,15 +16,6 @@ window.EPISODES = [
     art: "art/tree.svg", color: "#1f6f50"
   },
   {
-    id: "demo-intro",
-    title:    { en: "Read-along test", sk: "Skúška čítania" },
-    subtitle: { en: "Robot voices, just for testing", sk: "Robotické hlasy, len na skúšku" },
-    art: "art/tree.svg", color: "#3d6b8a",
-    audio:      { en: "audio/demo-intro.en.mp3", sk: "audio/demo-intro.sk.mp3" },
-    transcript: { en: "transcripts/demo-intro.en.json", sk: "transcripts/demo-intro.sk.json" },
-    added: "2026-12-20"
-  },
-  {
     id: "thor-1",
     title:    { en: "Thor's Stolen Hammer", sk: "Thorovo ukradnuté kladivo" },
     subtitle: { en: "Part 1: The hammer is gone!", sk: "1. časť: Kladivo zmizlo!" },

@@ -24,7 +24,9 @@ def silences(path, noise="-35dB", min_len=0.3):
     return list(zip(starts, ends))
 
 def align(audio, script_path):
-    lines = read_script(script_path)
+    return align_lines(audio, read_script(script_path))
+
+def align_lines(audio, lines):
     total = duration(audio)
     sil = silences(audio)
     # speech runs from the end of any leading silence to the start of any trailing one

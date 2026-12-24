@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sk">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -286,8 +286,8 @@
           more: "Ďalšie príbehy sú na ceste ❄", soon: "Už čoskoro", yes: "Áno! Poď ďalej!", nope: "Hmm, skoro. Skús znova!",
           only: { en: "len po anglicky", sk: "len po slovensky" } }
   };
-  let lang = store.get("lang", "en");
-  if (!UI[lang]) lang = "en";
+  let lang = store.get("lang", "sk");
+  if (!UI[lang]) lang = "sk";
   const other = () => (lang === "en" ? "sk" : "en");
   const tr = (x, l) => (x && typeof x === "object") ? (x[l || lang] || x.en || x.sk || "") : (x || "");
 
