@@ -1,0 +1,330 @@
+[
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "MAREK A ĽUBI"
+  ],
+  "text": "[excited] Príbehy pre Margu!"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ",
+   "ROZPRÁVAČ",
+   "ROZPRÁVAČ",
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Ahoj, Margu. Dnešný príbeh je o Thorovi, bohovi hromu, a o tej najdôležitejšej veci, ktorú mal: o jeho kladive. Volalo sa Mjölnir. Povieš to? Mjol-nír. Mjölnir! [pause] Mjölnir nebolo obyčajné kladivo. Keď ním Thor zatočil, po oblohe zahrmelo. Keď ho hodil, vždy, ale naozaj vždy sa mu vrátilo späť do ruky. S Mjölnirom Thor chránil bohov pred obrami, ktorí žili v studených zasnežených horách. [pause] Jedného rána sa Thor zobudil vo svojej veľkej drevenej posteli. Ponaťahoval sa. Zívol si tým najväčším zívnutím. A natiahol ruku po kladive, ktoré mal vždy hneď vedľa seba. [long pause] [pause] Nebolo tam."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[gruff voice] Hm? Kde je moje kladivo?"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Pozrel sa pod vankúš."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[gruff voice] Tu nie je."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Pozrel sa pod posteľ."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[gruff voice] Ani tu nie je!"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Pozrel sa do topánok, za dvere, a dokonca aj do sena pre kozy."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[getting louder] KDE... JE... MOJE... KLADIVO?!"
+ },
+ {
+  "kind": "sfx",
+  "text": "One big deep rolling thunder clap"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ",
+   "LOKI"
+  ],
+  "text": "[warmly] Thorova ryšavá brada sa triasla. Aj tvár mu očervenela. A keď Thor potreboval pomoc s niečím zložitým, mohol sa obrátiť iba na jedného. Na najprefíkanejšieho zo všetkých bohov: na Lokiho. [pause] [mischievously] Dobré ráno, Thor! Vyzeráš... trošku rozrušene."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[gruff voice] Loki! Moje kladivo zmizlo. Niekto mi ukradol Mjölnir!"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "LOKI"
+  ],
+  "text": "[mischievously] Ukradol? Ojoj, to je zlé. To je veľmi, veľmi zlé. Keď sa obri dozvedia, že nemáš kladivo, budú tu cez hory dupotať, ani sa nenazdáš."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[gruff voice] To viem aj ja! Tak mi ho pomôž nájsť!"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "LOKI",
+   "ROZPRÁVAČ",
+   "LOKI",
+   "FREYA",
+   "ROZPRÁVAČ"
+  ],
+  "text": "[mischievously] Hmm. Myslím, že ho vzal nejaký obor. A aby som obra našiel, musím letieť. Viem presne, koho poprosiť. [pause] [warmly] Tak Loki s Thorom išli za bohyňou Freyou. Freya bola najkrajšia zo všetkých bohýň. Mala zlaté vlasy, jazdila na voze, ktorý ťahali dve veľké mačky, a mala čarovný plášť zo sokolích pierok. Kto si ho obliekol, vedel lietať ako vták. [pause] [mischievously] Freya, zlatko. Mohli by sme si požičať tvoj pierkový plášť? Thor stratil kladivo. [pause] [proudly] Thor stratil kladivo? Tak si ho, samozrejme, požičaj. Požičala by som ti ho, aj keby bol celý zo zlata. [pause] [warmly] Loki si obliekol plášť. Fuuuš! Z rúk sa mu stali krídla. A vzlietol hore, ponad dúhový most, ponad lesy a zamrznuté rieky, až do Jötunheimu, krajiny obrov."
+ },
+ {
+  "kind": "sfx",
+  "text": "Soft winter wind whooshing over snowy mountains, gentle"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Tam na kopci sedel obor. Volal sa Thrym a bol to kráľ mrazivých obrov. Práve zapletal zlaté stužky svojim psom a česal hrivy svojim koňom, a pritom si spokojne pobrukoval, akoby sa z niečoho veľmi tešil."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THRYM"
+  ],
+  "text": "[deep voice] [slowly] No toto, no toto. Veď to je Loki. Čo ty tu robíš, tak ďaleko od domova?"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "LOKI"
+  ],
+  "text": "[mischievously] Ale, nič zvláštne. Len tak poletujem. Pekné počasie. Zasnežené. A... nevidel si náhodou nejaké kladivo?"
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THRYM"
+  ],
+  "text": "[chuckles] Kladivo? Možno hej. Možno som vzal Thorovo kladivo. Možno som ho skryl hlboko, hlbočizne pod zem, tak hlboko, že ho nikto nikdy nenájde."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "LOKI"
+  ],
+  "text": "[mischievously] Aha. A ako hlboko presne?"
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THRYM"
+  ],
+  "text": "[deep voice] [slowly] Osem míľ hlboko!"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "LOKI"
+  ],
+  "text": "[mischievously] To je... dosť hlboko. A čo by si chcel za to, aby si ho vrátil?"
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THRYM"
+  ],
+  "text": "[deep voice] [slowly] Iba jednu vec. Chcem si vziať bohyňu Freyu. Priveď mi Freyu ako nevestu a Thor dostane svoje kladivo."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Loki mával pierkovými krídlami, čo najrýchlejšie vedel, celú cestu domov. Thor ho už čakal pri dverách."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[gruff voice] No? Našiel si ho?"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "LOKI"
+  ],
+  "text": "[mischievously] Našiel. Teda, našiel som toho, kto ho vzal. Thrym, kráľ obrov. Skryl ho osem míľ pod zemou."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[gruff voice] Osem míľ?!"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "LOKI",
+   "ROZPRÁVAČ"
+  ],
+  "text": "[mischievously] A vráti ho iba vtedy... ak si ho Freya vezme. [pause] [warmly] Tak sa vrátili k Freye."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[gruff voice] Freya! Obleč si najkrajšie šaty. Budeš sa vydávať za obra. [long pause]"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ",
+   "FREYA",
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Ojoj. Freya nebola nadšená. Ani trošičku. Tak sa nahnevala, že sa celá sieň otriasla. Lavice drnčali. A jej krásny zlatý náhrdelník urobil cink, cink, cink! a korálky sa rozskákali po celej zemi. [pause] [proudly] Vydať sa za OBRA? Ja? Bývať v tých studených, smradľavých horách s Thrymom a jeho psami? Ani náhodou! Nájdi si svoje kladivo sám, Thor! [pause] [warmly] Thor a Loki vyšli z Freyinej siene. Thor si sadol na kameň a podoprel si bradu rukami."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[gruff voice] Žiadne kladivo. Žiadna Freya. Čo teraz?"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ",
+   "LOKI"
+  ],
+  "text": "[warmly] Loki sa pozrel na Thora. Pozrel sa na jeho veľké čižmy, na jeho veľké ruky a na jeho veľkú ryšavú bradu. A na Lokiho tvári sa rozlial prefíkaný úsmev. [pause] [mischievously] Thor... mám nápad."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[gruff voice] Ten úsmev sa mi nepáči, Loki."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "LOKI"
+  ],
+  "text": "[mischievously] Thrym chce nevestu. Tak mu dáme nevestu. Nevestu v dlhých bielych šatách a so závojom cez tvár, aby nikto nevidel, kto to v skutočnosti je."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[gruff voice] Ale Freya povedala nie."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "LOKI"
+  ],
+  "text": "[mischievously] A kto hovorí o Freye? Myslel som... teba."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[shouting] MŇA?!"
+ },
+ {
+  "kind": "sfx",
+  "text": "One big deep rolling thunder clap"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Oblečie sa Thor naozaj za nevestu? Všimne si to obor? A dostane Thor ešte niekedy svoje kladivo späť? To sa dozvieš nabudúce, v druhej časti: Thorova svadba."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "MAREK A ĽUBI"
+  ],
+  "text": "[excited] Dobrú noc, Margu!"
+ }
+]

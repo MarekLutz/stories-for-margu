@@ -1,0 +1,84 @@
+[
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "MAREK A ĽUBI"
+  ],
+  "text": "[excited] Príbehy pre Margu!"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ",
+   "ROZPRÁVAČ",
+   "ROZPRÁVAČ",
+   "ROZPRÁVAČ",
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Ahoj, Margu! Skôr ako začnú naše príbehy, vyberieme sa na výlet do ďalekej, prastarej a veľmi zasneženej krajiny: do sveta severských bohov. Vikingovia si tieto príbehy rozprávali veľmi, veľmi dávno, pri ohni počas studených zimných nocí. Presne tak, ako to teraz robíme my. [pause] Zatvor oči a predstav si strom. Nie hocijaký strom. Ten najväčší strom, aký kedy bol. Volá sa Yggdrasil. Povieš to? Ig-dra-sil. [pause] Yggdrasil je taký veľký, že v jeho konároch a koreňoch sú celé svety. Deväť svetov! Ale dnes navštívime iba tri. [pause] Úplne hore je Asgard, kde bývajú bohovia, v zlatých sieňach s lesklými strechami. V strede je Midgard. Tam bývajú ľudia, takí ako ty a ja. A za studenými horami je Jötunheim, krajina obrov. Brrr. [pause] Aby si sa dostala z Midgardu hore do Asgardu, musíš prejsť po moste z dúhy. Stráži ho bdelý boh Heimdall. Počuje dokonca aj to, ako rastie tráva a ako rastie vlna na ovciach!"
+ },
+ {
+  "kind": "sfx",
+  "text": "Soft winter wind whooshing over snowy mountains, gentle"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ",
+   "ROZPRÁVAČ",
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] A keď budeš počúvať naozaj pozorne, možno začuješ malú veveričku. Volá sa Ratatosk a celý deň behá hore-dole po veľkom strome a nosí správy. Škrab, škrab, škrab. Je to trošku klebetnica. [pause] A teraz sa zoznámime s bohmi. Už čakajú, aby ťa pozdravili. [pause] Najprv kráľ bohov. Má jedno oko, dlhú sivú bradu a veľký klobúk so širokou strechou. Na pleciach mu sedia dva havrany a šepkajú mu všetko, čo sa vo svete deje."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "ODIN"
+  ],
+  "text": "[elderly voice] [warmly] Ahoj, Margu. Ja som Odin, Otec všetkých. Jedno oko som dal za dúšok zo studne múdrosti, a tak teraz viem veľmi veľa vecí. A jazdím na koni, ktorý má osem nôh. Volá sa Sleipnir a je veľmi, veľmi rýchly."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ",
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Margu, poznáš Dia, kráľa gréckych bohov? Odin je trošku ako Zeus. Len má viac havranov. [pause] Potom príde Odinov syn. Je veľký. Je silný. Má ryšavú bradu a kladivo a strašne rád je."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "THOR"
+  ],
+  "text": "[excited] [shouting] AHOJ, MARGU! Ja som Thor, boh hromu! Toto je moje kladivo, Mjölnir. Keď ním zatočím... [thunder] ...to je ten hrom, čo počuješ v búrke. Môj voz ťahajú dve kozy, Škrípozub a Cvakozub. Dobré kozy."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ",
+   "FREYA",
+   "ROZPRÁVAČ",
+   "LOKI",
+   "ROZPRÁVAČ",
+   "LOKI",
+   "ROZPRÁVAČ",
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Potom je tu bohyňa Freya. Má zlaté vlasy, voz, ktorý ťahajú dve veľké mačky, a čarovný plášť zo sokolích pierok, v ktorom vie lietať. [pause] [proudly] Ahoj, Margu. Ak sa na teba niekedy nejaká mačka pozrie veľmi múdro... možno je to jedna z mojich. [pause] [warmly] A nakoniec je tu ešte niekto, kto má stále niečo za lubom. [pause] [mischievously] Á, ahoj, Margu. Ja som Loki. Ja som ten šikovný. Viem sa premeniť na čokoľvek: na rybu, na muchu, na koňa. Niekedy bohom pomôžem z problémov... [pause] [warmly] A niekedy ich do tých problémov najprv sám dostane. [pause] [mischievously] No... áno. Aj to. [pause] [warmly] Tak to sú naši bohovia: múdry Odin, mocný Thor, krásna Freya a prefíkaný Loki. A na druhej strane hôr bývajú obri. Niektorí sú obrovskí a nevrlí, niektorí sú záludní a stále sa snažia bohom vyviesť nejakú lumpárňu. [pause] V našom prvom príbehu urobí jeden obor niečo veľmi, veľmi nezbedné. Ukradne Thorovi kladivo! Čo urobí Thor? To sa dozvieš nabudúce."
+ },
+ {
+  "kind": "tts",
+  "actor": "Marek",
+  "who": [
+   "MAREK A ĽUBI"
+  ],
+  "text": "[excited] Dobrú noc, Margu!"
+ }
+]
