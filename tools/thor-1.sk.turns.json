@@ -1,14 +1,6 @@
 [
  {
   "kind": "tts",
-  "actor": "Marek",
-  "who": [
-   "MAREK A ĽUBI"
-  ],
-  "text": "[excited] Príbehy pre Margu!"
- },
- {
-  "kind": "tts",
   "actor": "Lubi",
   "who": [
    "ROZPRÁVAČ",
