@@ -62,16 +62,58 @@
   "kind": "tts",
   "actor": "Lubi",
   "who": [
-   "ROZPRÁVAČ",
-   "FREYA",
-   "ROZPRÁVAČ",
-   "LOKI",
-   "ROZPRÁVAČ",
-   "LOKI",
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Potom je tu bohyňa Freya. Má zlaté vlasy, voz, ktorý ťahajú dve veľké mačky, a čarovný plášť zo sokolích pierok, v ktorom vie lietať."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "FREYA"
+  ],
+  "text": "[proudly] Ahoj, Margu. Ak sa na teba niekedy nejaká mačka pozrie veľmi múdro... možno je to jedna z mojich."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] A nakoniec je tu ešte niekto, kto má stále niečo za lubom."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "LOKI"
+  ],
+  "text": "[mischievously] Á, ahoj, Margu. Ja som Loki. Ja som ten šikovný. Viem sa premeniť na čokoľvek: na rybu, na muchu, na koňa. Niekedy bohom pomôžem z problémov..."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] A niekedy ich do tých problémov najprv sám dostane."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "LOKI"
+  ],
+  "text": "[mischievously] No... áno. Aj to."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
    "ROZPRÁVAČ",
    "ROZPRÁVAČ"
   ],
-  "text": "[warmly] Potom je tu bohyňa Freya. Má zlaté vlasy, voz, ktorý ťahajú dve veľké mačky, a čarovný plášť zo sokolích pierok, v ktorom vie lietať. [pause] [proudly] Ahoj, Margu. Ak sa na teba niekedy nejaká mačka pozrie veľmi múdro... možno je to jedna z mojich. [pause] [warmly] A nakoniec je tu ešte niekto, kto má stále niečo za lubom. [pause] [mischievously] Á, ahoj, Margu. Ja som Loki. Ja som ten šikovný. Viem sa premeniť na čokoľvek: na rybu, na muchu, na koňa. Niekedy bohom pomôžem z problémov... [pause] [warmly] A niekedy ich do tých problémov najprv sám dostane. [pause] [mischievously] No... áno. Aj to. [pause] [warmly] Tak to sú naši bohovia: múdry Odin, mocný Thor, krásna Freya a prefíkaný Loki. A na druhej strane hôr bývajú obri. Niektorí sú obrovskí a nevrlí, niektorí sú záludní a stále sa snažia bohom vyviesť nejakú lumpárňu. [pause] V našom prvom príbehu urobí jeden obor niečo veľmi, veľmi nezbedné. Ukradne Thorovi kladivo! Čo urobí Thor? To sa dozvieš nabudúce."
+  "text": "[warmly] Tak to sú naši bohovia: múdry Odin, mocný Thor, krásna Freya a prefíkaný Loki. A na druhej strane hôr bývajú obri. Niektorí sú obrovskí a nevrlí, niektorí sú záludní a stále sa snažia bohom vyviesť nejakú lumpárňu. [pause] V našom prvom príbehu urobí jeden obor niečo veľmi, veľmi nezbedné. Ukradne Thorovi kladivo! Čo urobí Thor? To sa dozvieš nabudúce."
  },
  {
   "kind": "tts",

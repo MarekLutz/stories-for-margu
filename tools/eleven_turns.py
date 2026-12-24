@@ -19,6 +19,8 @@ SFX = {"BUM": "One big deep rolling thunder clap", "BOOM": "One big deep rolling
        "jemný vietor": "Soft winter wind whooshing over snowy mountains, gentle",
        "soft wind": "Soft winter wind whooshing over snowy mountains, gentle"}
 
+SPLIT = True   # one take per speaker, so the narrator can use its own voice
+
 def turns(path):
     out, cur = [], None
     for raw in open(path, encoding="utf-8"):
@@ -37,7 +39,7 @@ def turns(path):
         text = re.sub(r"\s+", " ", text).strip()
         actor = ACTOR[who]
         piece = text if text.startswith("[") else VOICE_TAG[who] + " " + text
-        if cur and cur["actor"] == actor:
+        if cur and cur["actor"] == actor and (not SPLIT or cur["who"][-1] == who):
             if who == cur["who"][-1] and not text.startswith("["):
                 piece = text
             cur["text"] += " [pause] " + piece; cur["who"].append(who)

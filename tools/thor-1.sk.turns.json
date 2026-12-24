@@ -82,10 +82,17 @@
   "kind": "tts",
   "actor": "Lubi",
   "who": [
-   "ROZPRÁVAČ",
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Thorova ryšavá brada sa triasla. Aj tvár mu očervenela. A keď Thor potreboval pomoc s niečím zložitým, mohol sa obrátiť iba na jedného. Na najprefíkanejšieho zo všetkých bohov: na Lokiho."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
    "LOKI"
   ],
-  "text": "[warmly] Thorova ryšavá brada sa triasla. Aj tvár mu očervenela. A keď Thor potreboval pomoc s niečím zložitým, mohol sa obrátiť iba na jedného. Na najprefíkanejšieho zo všetkých bohov: na Lokiho. [pause] [mischievously] Dobré ráno, Thor! Vyzeráš... trošku rozrušene."
+  "text": "[mischievously] Dobré ráno, Thor! Vyzeráš... trošku rozrušene."
  },
  {
   "kind": "tts",
@@ -115,13 +122,41 @@
   "kind": "tts",
   "actor": "Lubi",
   "who": [
-   "LOKI",
-   "ROZPRÁVAČ",
-   "LOKI",
-   "FREYA",
+   "LOKI"
+  ],
+  "text": "[mischievously] Hmm. Myslím, že ho vzal nejaký obor. A aby som obra našiel, musím letieť. Viem presne, koho poprosiť."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
    "ROZPRÁVAČ"
   ],
-  "text": "[mischievously] Hmm. Myslím, že ho vzal nejaký obor. A aby som obra našiel, musím letieť. Viem presne, koho poprosiť. [pause] [warmly] Tak Loki s Thorom išli za bohyňou Freyou. Freya bola najkrajšia zo všetkých bohýň. Mala zlaté vlasy, jazdila na voze, ktorý ťahali dve veľké mačky, a mala čarovný plášť zo sokolích pierok. Kto si ho obliekol, vedel lietať ako vták. [pause] [mischievously] Freya, zlatko. Mohli by sme si požičať tvoj pierkový plášť? Thor stratil kladivo. [pause] [proudly] Thor stratil kladivo? Tak si ho, samozrejme, požičaj. Požičala by som ti ho, aj keby bol celý zo zlata. [pause] [warmly] Loki si obliekol plášť. Fuuuš! Z rúk sa mu stali krídla. A vzlietol hore, ponad dúhový most, ponad lesy a zamrznuté rieky, až do Jötunheimu, krajiny obrov."
+  "text": "[warmly] Tak Loki s Thorom išli za bohyňou Freyou. Freya bola najkrajšia zo všetkých bohýň. Mala zlaté vlasy, jazdila na voze, ktorý ťahali dve veľké mačky, a mala čarovný plášť zo sokolích pierok. Kto si ho obliekol, vedel lietať ako vták."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "LOKI"
+  ],
+  "text": "[mischievously] Freya, zlatko. Mohli by sme si požičať tvoj pierkový plášť? Thor stratil kladivo."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "FREYA"
+  ],
+  "text": "[proudly] Thor stratil kladivo? Tak si ho, samozrejme, požičaj. Požičala by som ti ho, aj keby bol celý zo zlata."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Loki si obliekol plášť. Fuuuš! Z rúk sa mu stali krídla. A vzlietol hore, ponad dúhový most, ponad lesy a zamrznuté rieky, až do Jötunheimu, krajiny obrov."
  },
  {
   "kind": "sfx",
@@ -227,10 +262,17 @@
   "kind": "tts",
   "actor": "Lubi",
   "who": [
-   "LOKI",
+   "LOKI"
+  ],
+  "text": "[mischievously] A vráti ho iba vtedy... ak si ho Freya vezme."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
    "ROZPRÁVAČ"
   ],
-  "text": "[mischievously] A vráti ho iba vtedy... ak si ho Freya vezme. [pause] [warmly] Tak sa vrátili k Freye."
+  "text": "[warmly] Tak sa vrátili k Freye."
  },
  {
   "kind": "tts",
@@ -244,11 +286,25 @@
   "kind": "tts",
   "actor": "Lubi",
   "who": [
-   "ROZPRÁVAČ",
-   "FREYA",
    "ROZPRÁVAČ"
   ],
-  "text": "[warmly] Ojoj. Freya nebola nadšená. Ani trošičku. Tak sa nahnevala, že sa celá sieň otriasla. Lavice drnčali. A jej krásny zlatý náhrdelník urobil cink, cink, cink! a korálky sa rozskákali po celej zemi. [pause] [proudly] Vydať sa za OBRA? Ja? Bývať v tých studených, smradľavých horách s Thrymom a jeho psami? Ani náhodou! Nájdi si svoje kladivo sám, Thor! [pause] [warmly] Thor a Loki vyšli z Freyinej siene. Thor si sadol na kameň a podoprel si bradu rukami."
+  "text": "[warmly] Ojoj. Freya nebola nadšená. Ani trošičku. Tak sa nahnevala, že sa celá sieň otriasla. Lavice drnčali. A jej krásny zlatý náhrdelník urobil cink, cink, cink! a korálky sa rozskákali po celej zemi."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "FREYA"
+  ],
+  "text": "[proudly] Vydať sa za OBRA? Ja? Bývať v tých studených, smradľavých horách s Thrymom a jeho psami? Ani náhodou! Nájdi si svoje kladivo sám, Thor!"
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Thor a Loki vyšli z Freyinej siene. Thor si sadol na kameň a podoprel si bradu rukami."
  },
  {
   "kind": "tts",
@@ -262,10 +318,17 @@
   "kind": "tts",
   "actor": "Lubi",
   "who": [
-   "ROZPRÁVAČ",
+   "ROZPRÁVAČ"
+  ],
+  "text": "[warmly] Loki sa pozrel na Thora. Pozrel sa na jeho veľké čižmy, na jeho veľké ruky a na jeho veľkú ryšavú bradu. A na Lokiho tvári sa rozlial prefíkaný úsmev."
+ },
+ {
+  "kind": "tts",
+  "actor": "Lubi",
+  "who": [
    "LOKI"
   ],
-  "text": "[warmly] Loki sa pozrel na Thora. Pozrel sa na jeho veľké čižmy, na jeho veľké ruky a na jeho veľkú ryšavú bradu. A na Lokiho tvári sa rozlial prefíkaný úsmev. [pause] [mischievously] Thor... mám nápad."
+  "text": "[mischievously] Thor... mám nápad."
  },
  {
   "kind": "tts",
