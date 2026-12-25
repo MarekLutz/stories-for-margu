@@ -37,7 +37,7 @@
   "who": [
    "LOKI"
   ],
-  "text": "[mischievously] Chceš to kladivo späť, alebo nie?"
+  "text": "[slyly] [teasing] Chceš to kladivo späť, alebo nie?"
  },
  {
   "kind": "tts",
@@ -53,7 +53,7 @@
   "who": [
    "LOKI"
   ],
-  "text": "[mischievously] Tak stoj chvíľu ticho."
+  "text": "[slyly] [quickly] Tak stoj chvíľu ticho."
  },
  {
   "kind": "tts",
@@ -117,7 +117,7 @@
   "who": [
    "LOKI"
   ],
-  "text": "[mischievously] Dokonalé! Vyzeráš nádherne. A ja pôjdem s tebou, oblečený ako tvoja družička."
+  "text": "[teasing] [playfully] Dokonalé! Vyzeráš nádherne. A ja pôjdem s tebou, oblečený ako tvoja družička."
  },
  {
   "kind": "tts",
@@ -187,7 +187,7 @@
   "who": [
    "LOKI"
   ],
-  "text": "[sweetly] Ach, to preto, že Freya sa tak tešila na svadbu s tebou, že celých osem dní nezjedla ani hryzok!"
+  "text": "[exaggerated sweetness] [quickly] Ach, to preto, že Freya sa tak tešila na svadbu s tebou, že celých osem dní nezjedla ani hryzok!"
  },
  {
   "kind": "tts",
@@ -235,7 +235,7 @@
   "who": [
    "LOKI"
   ],
-  "text": "[sweetly] Ach, to preto, že Freya sa tak tešila na svadbu s tebou, že celých osem nocí ani oka nezažmúrila!"
+  "text": "[exaggerated sweetness] [quickly] Ach, to preto, že Freya sa tak tešila na svadbu s tebou, že celých osem nocí ani oka nezažmúrila!"
  },
  {
   "kind": "tts",
@@ -296,7 +296,7 @@
   "who": [
    "LOKI"
   ],
-  "text": "[laughs] No, to bola ale krásna svadba."
+  "text": "[giggles] [slyly] No, to bola ale krásna svadba."
  },
  {
   "kind": "tts",
@@ -320,7 +320,7 @@
   "who": [
    "LOKI"
   ],
-  "text": "[whispers] Uvidíme."
+  "text": "[conspiratorial whisper] [slyly] Uvidíme."
  },
  {
   "kind": "tts",
@@ -336,6 +336,6 @@
   "who": [
    "MAREK A ĽUBI"
   ],
-  "text": "[excited] Dobrú noc, Margu!"
+  "text": "[softly] [sleepy] [whispers] Dobrú noc, Margu."
  }
 ]
