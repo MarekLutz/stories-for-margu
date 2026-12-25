@@ -1,0 +1,268 @@
+{
+ "lines": [
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Ahoj znova, Margu. Pamätáš si, čo sa stalo minule? Obor Thrym ukradol Thorovi kladivo Mjölnir. Skryl ho osem míľ pod zemou. A povedal, že ho vráti iba vtedy, ak si ho vezme bohyňa Freya. Ale Freya povedala...",
+   "start": 0.0,
+   "end": 16.16
+  },
+  {
+   "who": "FREYA",
+   "text": "Ani náhodou!",
+   "start": 16.61,
+   "end": 18.14
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Tak prefíkaný Loki dostal nápad. Thor si oblečie svadobné šaty a bude sa tváriť, že je nevesta.",
+   "start": 18.9,
+   "end": 26.58
+  },
+  {
+   "who": "THOR",
+   "text": "Ja si šaty NEOBLEČIEM.",
+   "start": 27.03,
+   "end": 29.27
+  },
+  {
+   "who": "LOKI",
+   "text": "Chceš to kladivo späť, alebo nie?",
+   "start": 30.23,
+   "end": 33.32
+  },
+  {
+   "who": "THOR",
+   "text": "...Chcem to kladivo späť.",
+   "start": 33.77,
+   "end": 35.73
+  },
+  {
+   "who": "LOKI",
+   "text": "Tak stoj chvíľu ticho.",
+   "start": 36.99,
+   "end": 38.22
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "A tak sa začalo obliekanie. Najprv dlhé biele svadobné šaty. Okolo Thorových veľkých pliec boli trošku tesné.",
+   "start": 38.99,
+   "end": 48.27
+  },
+  {
+   "who": "THOR",
+   "text": "Škriabu.",
+   "start": 48.72,
+   "end": 49.64
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Potom zväzok cinkajúcich kľúčov na opasok, tak ako ich za starých čias nosili nevesty. Cink, cink.",
+   "start": 50.53,
+   "end": 57.28
+  },
+  {
+   "who": "THOR",
+   "text": "Robia rámus.",
+   "start": 58.1,
+   "end": 59.55
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Potom Freyin vlastný zlatý náhrdelník, poskladaný späť korálku po korálke.",
+   "start": 60.31,
+   "end": 66.23
+  },
+  {
+   "who": "THOR",
+   "text": "Trblieta sa.",
+   "start": 66.68,
+   "end": 67.74
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "A nakoniec dlhý závoj cez tvár, aby zakryl jeho ohnivé oči a veľkú ryšavú bradu.",
+   "start": 68.57,
+   "end": 75.21
+  },
+  {
+   "who": "LOKI",
+   "text": "Dokonalé! Vyzeráš nádherne. A ja pôjdem s tebou, oblečený ako tvoja družička.",
+   "start": 76.09,
+   "end": 82.61
+  },
+  {
+   "who": "THOR",
+   "text": "Ak sa niekto zasmeje, idem domov.",
+   "start": 83.39,
+   "end": 86.19
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Thor nasadol do svojho voza, ktorý ťahali dve kozy. A už aj uháňali ponad hory. A ako išli, hrmelo a skaly praskali, pretože aj vo svadobných šatách bol Thor stále bohom hromu.",
+   "start": 86.64,
+   "end": 100.8
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Ďaleko odtiaľ, vo svojej veľkej studenej sieni, ich obor Thrym počul prichádzať.",
+   "start": 105.7,
+   "end": 112.34
+  },
+  {
+   "who": "THRYM",
+   "text": "Je tu! Moja nevesta je tu! Rýchlo, obri! Nastelte slamu na lavice! Neste hostinu!",
+   "start": 112.79,
+   "end": 119.2
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Obri pripravili obrovskú svadobnú hostinu. Bol tam celý pečený vôl. Bolo tam osem veľkých rýb. Boli tam taniere a taniere koláčov a sladkostí a obrovské sudy medového nápoja.",
+   "start": 119.96,
+   "end": 134.99
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Thor si sadol za stôl so závojom cez tvár. A Thor bol hladný. Veľmi hladný. Tak zjedol celého vola.",
+   "start": 136.19,
+   "end": 145.07
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "A všetkých osem rýb. A všetky koláče a sladkosti, ktoré boli pre dámy. A vypil tri celé sudy medového nápoja. Hlt, hlt, hlt!",
+   "start": 147.33,
+   "end": 158.44
+  },
+  {
+   "who": "THRYM",
+   "text": "No to snáď nie! Ešte som nevidel nevestu, ktorá by toľko zjedla! A toľko vypila!",
+   "start": 158.89,
+   "end": 165.77
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Loki, šikovná družička, sa rýchlo naklonil.",
+   "start": 166.22,
+   "end": 170.3
+  },
+  {
+   "who": "LOKI",
+   "text": "Ach, to preto, že Freya sa tak tešila na svadbu s tebou, že celých osem dní nezjedla ani hryzok!",
+   "start": 171.24,
+   "end": 178.11
+  },
+  {
+   "who": "THRYM",
+   "text": "Ách. Celých osem dní! To ma musí mať naozaj rada.",
+   "start": 178.56,
+   "end": 184.16
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Thrym bol taký šťastný, že chcel nevestu pobozkať. Naklonil sa a nadvihol cíp závoja. A rovno naňho zazreli dve ohnivé oči.",
+   "start": 184.61,
+   "end": 195.01
+  },
+  {
+   "who": "THOR",
+   "text": "Grrrrr.",
+   "start": 195.46,
+   "end": 198.01
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Thrym odskočil až na druhý koniec siene.",
+   "start": 198.79,
+   "end": 201.66
+  },
+  {
+   "who": "THRYM",
+   "text": "Prečo má Freya také... také divoké oči? Horia ako oheň!",
+   "start": 202.44,
+   "end": 208.22
+  },
+  {
+   "who": "LOKI",
+   "text": "Ach, to preto, že Freya sa tak tešila na svadbu s tebou, že celých osem nocí ani oka nezažmúrila!",
+   "start": 209.48,
+   "end": 216.17
+  },
+  {
+   "who": "THRYM",
+   "text": "Ách. Celých osem nocí! Tak je čas. Poďme na svadbu! Obri, doneste kladivo! Položíme ho neveste do lona, aby požehnalo svadbu.",
+   "start": 216.62,
+   "end": 227.9
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Dvaja obri odišli a vrátili sa, funeli a supeli a niesli Mjölnir. Opatrne ho položili neveste do lona.",
+   "start": 228.35,
+   "end": 237.28
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Pod závojom sa Thor usmial tým najväčším úsmevom z celého príbehu. Jeho ruka zovrela rukoväť kladiva. A postavil sa.",
+   "start": 239.15,
+   "end": 248.67
+  },
+  {
+   "who": "THOR",
+   "text": "PREKVAPENIE!",
+   "start": 249.12,
+   "end": 250.48
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Strhol si závoj. Odhodil cinkajúce kľúče. A tu bola jeho veľká ryšavá brada, aby ju každý videl.",
+   "start": 250.93,
+   "end": 259.49
+  },
+  {
+   "who": "THRYM",
+   "text": "To nie je Freya! To je... THOR!",
+   "start": 259.94,
+   "end": 263.86
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Thor zatočil kladivom a hrom otriasol sieňou. Obri popadali z lavíc. Taniere lietali. Sudy sa kotúľali. Thrym spadol dozadu rovno cez dvere a pristál hlavou napred v obrovskom záveji, len čižmy mu trčali von. A všetci obri do jedného utekali preč cez hory tak rýchlo, ako ich len ich veľké nohy niesli.",
+   "start": 268.76,
+   "end": 292.36
+  },
+  {
+   "who": "LOKI",
+   "text": "No, to bola ale krásna svadba.",
+   "start": 293.26,
+   "end": 297.28
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "Thor a Loki sa spolu viezli domov a Mjölnir mal Thor bezpečne v ruke. A od toho dňa Thor už nikdy nespustil kladivo z očí. Ani keď spal.",
+   "start": 298.06,
+   "end": 309.34
+  },
+  {
+   "who": "THOR",
+   "text": "A šaty si už NIKDY neoblečiem.",
+   "start": 309.79,
+   "end": 312.08
+  },
+  {
+   "who": "LOKI",
+   "text": "Uvidíme.",
+   "start": 313.48,
+   "end": 314.34
+  },
+  {
+   "who": "ROZPRÁVAČ",
+   "text": "A to je príbeh o tom, ako Thor dostal svoje kladivo späť.",
+   "start": 315.17,
+   "end": 319.33
+  },
+  {
+   "who": "MAREK A ĽUBI",
+   "text": "Dobrú noc, Margu!",
+   "start": 319.78,
+   "end": 320.92
+  }
+ ]
+}

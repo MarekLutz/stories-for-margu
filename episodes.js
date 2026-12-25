@@ -27,7 +27,8 @@ window.EPISODES = [
     id: "thor-2",
     title:    { en: "Thor's Stolen Hammer", sk: "Thorovo ukradnuté kladivo" },
     subtitle: { en: "Part 2: Thor's wedding", sk: "2. časť: Thorova svadba" },
-    art: "art/thor.svg", color: "#c0612b"
+    art: "art/thor.svg", color: "#c0612b",
+    audio: { sk: "audio/thor-2.sk.mp3" }, transcript: { sk: "transcripts/thor-2.sk.json" }, added: "2026-12-25"
   },
   {
     id: "loki-gifts",
