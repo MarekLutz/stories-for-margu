@@ -13,11 +13,18 @@ DIR = {"čoraz hlasnejšie": "[getting louder]", "getting louder": "[getting lou
        "starý a múdry": "[elderly voice] [warmly]", "old and wise": "[elderly voice] [warmly]",
        "hlasno a veselo": "[excited] [shouting]", "loud and cheerful": "[excited] [shouting]",
        "prefíkane": "[mischievously]", "sly": "[mischievously]",
-       "BUM": "[thunder]", "BOOM": "[thunder]"}
+       "BUM": "[thunder]", "BOOM": "[thunder]",
+       "frfle": "[grumbling]", "grumbling": "[grumbling]", "mrmle": "[muttering]", "muttering": "[muttering]",
+       "užasnuto": "[amazed]", "amazed": "[amazed]", "sladkým hlasom družičky": "[sweetly]",
+       "in a sweet bridesmaid voice": "[sweetly]", "sladko": "[sweetly]", "sweetly": "[sweetly]",
+       "hlboké zavrčanie": "[growls]", "a low growl": "[growls]", "smeje sa": "[laughs]", "laughing": "[laughs]",
+       "šepká": "[whispers]", "whispering": "[whispers]"}
 SFX = {"BUM": "One big deep rolling thunder clap", "BOOM": "One big deep rolling thunder clap",
        "jemné svišťanie vetra": "Soft winter wind whooshing over snowy mountains, gentle",
        "jemný vietor": "Soft winter wind whooshing over snowy mountains, gentle",
-       "soft wind": "Soft winter wind whooshing over snowy mountains, gentle"}
+       "soft wind": "Soft winter wind whooshing over snowy mountains, gentle",
+       "dupot kopýt": "Goat hooves galloping on a rocky mountain path, then a low distant rumble of thunder",
+       "galloping hooves": "Goat hooves galloping on a rocky mountain path, then a low distant rumble of thunder"}
 
 SPLIT = True   # one take per speaker, so the narrator can use its own voice
 
